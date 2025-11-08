@@ -1,0 +1,14 @@
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: xeno_mysql
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: xeno
+    ports:
+      - "3306:3306"
+    command: ["mysqld","--local-infile=1","--secure-file-priv=/var/lib/mysql-files"]
+    volumes:
+      - ../sql:/docker-entrypoint-initdb.d
+      - ../data/staging:/var/lib/mysql-files

@@ -1,0 +1,47 @@
+customer_id	full_name	email	phone	city	signup_date
+156259	Hrishita Gopal	divijdora@hotmail.com	7344359134	Delhi	2024-08-28
+159463	Divij Viswanathan	jwarrior@yahoo.com	9460578167	Delhi	2023-11-02
+191011	Samarth Subramanian	jivin90@gmail.com	8340412987	Delhi	2023-09-10
+196722	Adah Yogi	psoman@yahoo.com	8591581358	Delhi	2025-03-27
+245018	Kabir Vaidya	nhanda@bal.org	8491731479	Delhi	2023-05-11
+247923	Rania Bhattacharyya	devansh39@hotmail.com	8893549828	Delhi	2025-04-04
+250616	Nishith Ramachandran	gbarman@chacko.net	7822335748	Delhi	2024-06-13
+261495	Pihu Tailor	farhan12@chandra.com	7864389575	Delhi	2023-10-01
+267289	Umang Kaur	hdara@gmail.com	8681162759	Delhi	2025-03-27
+378194	Kavya Kadakia	golanayantara@gmail.com	7762967030	Delhi	2025-03-21
+433818	Yasmin Dora	aborra@dhawan.com	9248283582	Delhi	2023-12-30
+451453	Aarush Uppal	vritikabhargava@gmail.com	8927631712	Delhi	2024-05-19
+457035	Jhanvi Sehgal	darshitbose@sridhar.biz	8745916414	Delhi	2025-03-24
+457429	Tanya Gola	saanviramaswamy@yahoo.com	7006534601	Delhi	2024-08-22
+462199	Tara Dani	cbajaj@hotmail.com	9559381066	Delhi	2025-04-11
+494112	Krish Batta	aarav76@samra-hayre.net	7594832861	Delhi	2024-11-08
+512203	Tushar Rau	lmangat@yahoo.com	8215928685	Delhi	2024-02-08
+530489	Alia Deo	kartikgoswami@sule-divan.info	9838248510	Delhi	2024-03-14
+619706	Devansh Cherian	saniabram@gmail.com	8689239369	Delhi	2025-02-25
+678426	Nakul Dalal	rheabhargava@hotmail.com	8072751993	Delhi	2023-05-20
+682461	Reyansh Shan	lakshitsavant@halder.com	7230468901	Delhi	2024-10-14
+712034	Divyansh Bhasin	jivikavenkatesh@gmail.com	9243605829	Delhi	2025-03-19
+773075	Navya Dada	esuresh@dada.com	7104332746	Delhi	2023-07-28
+797875	Shlok Baria	uppalhiran@dhawan-kade.com	7129313419	Delhi	2023-09-13
+821989	Kavya Dhaliwal	aliajayaraman@yahoo.com	9510520062	Delhi	2024-09-28
+831980	Yashvi Acharya	chiragchawla@yahoo.com	9158063990	Delhi	2024-03-15
+861486	Heer Shah	frandhawa@hotmail.com	8080284453	Delhi	2024-06-28
+867473	Jivin Sibal	pbuch@dar.org	8263607515	Delhi	2024-02-17
+903347	Trisha Ghosh	aaryahi77@yahoo.com	9403455972	Delhi	2025-02-13
+951535	Trisha Bedi	dassjivin@mangat.com	8649469945	Delhi	2023-05-05
+979322	Heer Deo	prishamandal@hotmail.com	9752956189	Delhi	2025-03-22
+signups_last_30_days
+65
+city
+Bangalore
+Pune
+Hyderabad
+Kolkata
+Mumbai
+Delhi
+Ahmedabad
+Chennai
+city	signups
+Pune	32
+Kolkata	32
+Bangalore	31

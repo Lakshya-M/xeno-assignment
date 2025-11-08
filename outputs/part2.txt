@@ -1,0 +1,8 @@
+weekday	gmail_signups
+Monday	5
+Tuesday	6
+Wednesday	4
+Thursday	1
+Friday	9
+Saturday	2
+Sunday	7
